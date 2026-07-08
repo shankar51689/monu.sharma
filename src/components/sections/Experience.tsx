@@ -21,7 +21,7 @@ export default function Experience() {
           transition={{ duration: 0.6 }}
           className="mb-16 text-center"
         >
-          <div className="section-label mb-3">// Experience</div>
+          <div className="section-label mb-3"> Experience</div>
           <h2 className="section-title text-4xl md:text-5xl">
             My <span className="text-gradient">Journey</span>
           </h2>
@@ -49,17 +49,15 @@ export default function Experience() {
               initial={{ opacity: 0, x: i % 2 === 0 ? -50 : 50 }}
               animate={isInView ? { opacity: 1, x: 0 } : {}}
               transition={{ delay: 0.4 + i * 0.3, duration: 0.6 }}
-              className={`relative flex items-start gap-6 mb-12 ${
-                i % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
-              } flex-row`}
+              className={`relative flex items-start gap-6 mb-12 ${i % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
+                } flex-row`}
             >
               {/* Timeline dot */}
               <div className="absolute left-[12px] md:left-1/2 md:-translate-x-1/2 w-[18px] h-[18px] rounded-full z-10">
-                <div className={`w-full h-full rounded-full ${
-                  exp.type === 'current'
+                <div className={`w-full h-full rounded-full ${exp.type === 'current'
                     ? 'bg-green-400 shadow-lg shadow-green-400/40'
                     : 'bg-gradient-to-br from-primary to-secondary'
-                } flex items-center justify-center`}>
+                  } flex items-center justify-center`}>
                   <div className="w-2 h-2 rounded-full bg-neutral-950" />
                 </div>
                 {exp.type === 'current' && (
@@ -69,7 +67,10 @@ export default function Experience() {
 
               {/* Content Card */}
               <div className={`ml-12 md:ml-0 md:w-[45%] ${i % 2 === 0 ? 'md:pr-12' : 'md:pl-12'}`}>
-                <div className="glass-elevated rounded-2xl p-6 hover:border-primary/20 transition-all duration-300 group">
+                <div className="group relative glass rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-lg hover:shadow-black/20 overflow-hidden">
+                  {/* Top accent line */}
+                  <div className={`absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r ${i % 2 === 0 ? 'from-primary/60 to-transparent' : 'from-transparent to-primary/60 md:bg-gradient-to-l'}`} />
+
                   {/* Period badge */}
                   <div className="flex items-center gap-2 text-xs text-tertiary font-mono mb-3">
                     <Calendar size={12} />

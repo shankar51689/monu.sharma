@@ -32,7 +32,7 @@ export default function Skills() {
           transition={{ duration: 0.6 }}
           className="mb-12"
         >
-          <div className="section-label mb-3">// Skills</div>
+          <div className="section-label mb-3"> Skills</div>
           <h2 className="section-title text-4xl md:text-5xl">
             Technologies I <span className="text-gradient">Master</span>
           </h2>
@@ -70,35 +70,33 @@ export default function Skills() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3 }}
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
+            className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-5"
           >
             {activeSkills.map((skill, i) => (
               <motion.div
                 key={skill.name}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.08 }}
-                className="glass-elevated rounded-xl p-5 group hover:border-primary/20 transition-all duration-300 hover:-translate-y-1"
+                initial={{ opacity: 0, scale: 0.9, y: 20 }}
+                animate={{ opacity: 1, scale: 1, y: 0 }}
+                transition={{ delay: i * 0.05 }}
+                className="relative flex flex-col items-center justify-center p-6 glass rounded-2xl group hover:bg-white/[0.02] border border-white/5 hover:border-primary/40 hover:shadow-[0_0_30px_rgba(0,212,255,0.15)] transition-all duration-500 hover:-translate-y-2 overflow-hidden"
               >
-                <div className="flex items-center justify-between mb-3">
-                  <div className="flex items-center gap-3">
-                    <img src={skill.icon} alt={skill.name} className="w-7 h-7" />
-                    <span className="font-display font-medium text-neutral-200 group-hover:text-white transition-colors">
-                      {skill.name}
-                    </span>
-                  </div>
-                  <span className="text-xs font-mono text-primary">{skill.level}%</span>
-                </div>
+                {/* Glow Overlay on Hover */}
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/0 via-primary/[0.05] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
-                {/* Progress bar */}
-                <div className="h-1.5 bg-neutral-800 rounded-full overflow-hidden">
-                  <motion.div
-                    initial={{ width: 0 }}
-                    animate={isInView ? { width: `${skill.level}%` } : { width: 0 }}
-                    transition={{ delay: 0.5 + i * 0.1, duration: 1, ease: [0.22, 1, 0.36, 1] }}
-                    className="h-full rounded-full bg-gradient-to-r from-primary via-secondary to-tertiary"
+                {/* Icon Container */}
+                <div className="relative w-16 h-16 mb-4 rounded-2xl bg-gradient-to-br from-white/5 to-white/0 flex items-center justify-center group-hover:scale-110 transition-transform duration-500 border border-white/5 group-hover:border-primary/20">
+                  <img
+                    src={skill.icon}
+                    alt={skill.name}
+                    className={`w-8 h-8 object-contain drop-shadow-lg filter group-hover:brightness-110 transition-all ${skill.icon.includes('github') || skill.icon.includes('archlinux') ? 'brightness-0 invert opacity-80 group-hover:opacity-100' : ''
+                      }`}
                   />
                 </div>
+
+                {/* Skill Name */}
+                <span className="relative font-display font-medium text-neutral-300 group-hover:text-white transition-colors text-center text-sm tracking-wide">
+                  {skill.name}
+                </span>
               </motion.div>
             ))}
           </motion.div>

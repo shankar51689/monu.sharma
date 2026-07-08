@@ -70,9 +70,9 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-10 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-500">
           <p>© {new Date().getFullYear()} {personalInfo.name}. All rights reserved.</p>
-          <p className="flex items-center gap-1.5">
+          {/* <p className="flex items-center gap-1.5">
             Built with <Heart size={12} className="text-red-400" /> using React + Next.js + Framer Motion
-          </p>
+          </p> */}
         </div>
       </div>
     </footer>

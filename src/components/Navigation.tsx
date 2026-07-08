@@ -51,22 +51,22 @@ export default function Navigation() {
             : 'glass'
         }`}
       >
-        <div className="flex items-center px-2 py-2">
+        <div className="flex items-center px-1.5 py-1.5">
           {/* Logo */}
           <a
             href="#hero"
-            className="flex items-center gap-2 px-2 py-1 rounded-full hover:bg-white/5 transition-colors mr-1 group"
+            className="flex items-center gap-2 px-2 py-1 rounded-full hover:bg-white/5 transition-colors mr-0.5 group"
           >
             <div className="relative w-9 h-9 shrink-0">
               {/* Animated glow ring */}
-              <div className="absolute inset-[-1.5px] rounded-lg bg-gradient-to-br from-primary via-secondary to-tertiary opacity-60 group-hover:opacity-100 blur-[2px] transition-opacity duration-500" />
+              <div className="absolute inset-[-2px] rounded-xl bg-gradient-to-br from-primary via-secondary to-tertiary opacity-70 group-hover:opacity-100 blur-[3px] transition-opacity duration-500" />
               {/* Logo body */}
-              <div className="relative w-full h-full rounded-lg bg-neutral-950 flex items-center justify-center overflow-hidden">
+              <div className="relative w-full h-full rounded-xl bg-neutral-950 flex items-center justify-center overflow-hidden border border-white/10 group-hover:border-primary/30 transition-colors">
                 {/* Subtle inner gradient */}
-                <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-secondary/10" />
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-secondary/20 opacity-50" />
                 <span className="relative text-[0.6rem] font-bold font-mono tracking-tight">
                   <span className="text-primary">&lt;</span>
-                  <span className="text-white">MS</span>
+                  <span className="text-white drop-shadow-[0_0_8px_rgba(255,255,255,0.5)]">MS</span>
                   <span className="text-tertiary">/&gt;</span>
                 </span>
               </div>
@@ -82,13 +82,13 @@ export default function Navigation() {
                 className={`px-3 py-1.5 rounded-full text-[0.78rem] font-medium transition-all duration-300 relative whitespace-nowrap ${
                   activeSection === link.href.replace('#', '')
                     ? 'text-white'
-                    : 'text-neutral-400 hover:text-neutral-200'
+                    : 'text-neutral-400 hover:text-white'
                 }`}
               >
                 {activeSection === link.href.replace('#', '') && (
                   <motion.div
                     layoutId="nav-pill"
-                    className="absolute inset-0 bg-primary/20 border border-primary/30 rounded-full"
+                    className="absolute inset-0 bg-primary/15 border border-primary/30 rounded-full shadow-[0_0_15px_rgba(16,185,129,0.12)]"
                     transition={{ type: 'spring', stiffness: 300, damping: 30 }}
                   />
                 )}
@@ -101,9 +101,9 @@ export default function Navigation() {
           <a
             href={personalInfo.resumeUrl}
             download
-            className="hidden md:flex items-center gap-1.5 px-3 py-1.5 ml-1 rounded-full bg-gradient-to-r from-primary to-secondary text-white text-[0.72rem] font-medium hover:shadow-lg hover:shadow-primary/25 transition-all duration-300 hover:-translate-y-0.5 shrink-0"
+            className="hidden md:flex items-center gap-1.5 px-4 py-1.5 ml-1 rounded-full bg-primary text-neutral-950 text-[0.78rem] font-medium shadow-[0_0_15px_rgba(16,185,129,0.2)] hover:shadow-[0_0_25px_rgba(16,185,129,0.35)] transition-all duration-300 hover:-translate-y-0.5 shrink-0"
           >
-            <Download size={11} />
+            <Download size={13} />
             <span>Resume</span>
           </a>
 
@@ -146,7 +146,7 @@ export default function Navigation() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
-              className="mt-4 flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-primary to-secondary text-white font-medium"
+              className="mt-4 flex items-center gap-2 px-6 py-3 rounded-full bg-primary text-neutral-950 font-medium shadow-[0_0_20px_rgba(16,185,129,0.25)]"
             >
               <Download size={18} />
               Download Resume

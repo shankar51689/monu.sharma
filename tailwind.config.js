@@ -8,20 +8,20 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        primary: '#0066FF',
-        secondary: '#8B5CF6',
-        tertiary: '#00F0FF',
+        primary: '#10B981',
+        secondary: '#059669',
+        tertiary: '#6EE7B7',
         neutral: {
-          950: '#0A0C14',
-          900: '#0F1219',
-          800: '#161A26',
-          700: '#1E2333',
-          600: '#2A3040',
-          500: '#4A5168',
-          400: '#6B7490',
-          300: '#9CA3B8',
-          200: '#C8CDD8',
-          100: '#E8EBF0',
+          950: '#0C1210',
+          900: '#131B18',
+          800: '#1A2420',
+          700: '#22302A',
+          600: '#2D3F37',
+          500: '#4A6358',
+          400: '#6B8A7D',
+          300: '#9CB3A8',
+          200: '#C8D8D0',
+          100: '#E8F0EC',
         },
       },
       fontFamily: {
@@ -44,8 +44,8 @@ module.exports = {
           '50%': { transform: 'translateY(-20px)' },
         },
         glow: {
-          '0%': { boxShadow: '0 0 20px rgba(0, 102, 255, 0.3)' },
-          '100%': { boxShadow: '0 0 40px rgba(139, 92, 246, 0.5)' },
+          '0%': { boxShadow: '0 0 20px rgba(16, 185, 129, 0.25)' },
+          '100%': { boxShadow: '0 0 40px rgba(5, 150, 105, 0.4)' },
         },
         slideUp: {
           '0%': { transform: 'translateY(30px)', opacity: '0' },
@@ -59,11 +59,15 @@ module.exports = {
           '0%': { transform: 'translateX(0%)' },
           '100%': { transform: 'translateX(-50%)' },
         },
+        shimmer: {
+          '0%': { transform: 'translateX(-100%)' },
+          '100%': { transform: 'translateX(100%)' },
+        },
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-        'mesh-gradient': 'radial-gradient(at 40% 20%, rgba(0, 102, 255, 0.15) 0%, transparent 50%), radial-gradient(at 80% 0%, rgba(139, 92, 246, 0.1) 0%, transparent 50%), radial-gradient(at 0% 50%, rgba(0, 240, 255, 0.08) 0%, transparent 50%)',
+        'mesh-gradient': 'radial-gradient(at 40% 20%, rgba(16, 185, 129, 0.1) 0%, transparent 50%), radial-gradient(at 80% 0%, rgba(5, 150, 105, 0.07) 0%, transparent 50%), radial-gradient(at 0% 50%, rgba(110, 231, 183, 0.05) 0%, transparent 50%)',
       },
     },
   },

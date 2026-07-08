@@ -9,6 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@hcaptcha/react-hcaptcha": "^2.0.2",
     "@react-three/drei": "^9.99.0",
     "@react-three/fiber": "^8.15.0",
     "framer-motion": "^11.0.0",

@@ -11,7 +11,7 @@ export const personalInfo = {
   github: 'https://github.com/shankar51689',
   portfolio: '#',
   resumeUrl: '/resume.pdf',
-  profileImage: '/profile.png',
+  profileImage: '/projects/profile_img.png',
 }
 
 export const education = [
@@ -32,7 +32,7 @@ export const education = [
 export const experience = [
   {
     title: 'Flutter Developer',
-    company: 'Netoyed',
+    company: 'Netoyed (Grapes Telecom Pvt Ltd)',
     location: 'Noida',
     period: 'Jan 2025 — Present',
     type: 'current',
@@ -108,6 +108,7 @@ export interface Project {
   logo: string
   images: string[]
   playStoreUrl?: string
+  packageUrl?: string
   features: string[]
 }
 
@@ -134,10 +135,11 @@ export const projects: Project[] = [
     title: 'UX4G Design System',
     shortDescription: 'Mobile design system for MeitY with dynamic theming and reusable components',
     fullDescription: 'Building a scalable and configurable design system from scratch for the Government of India under MeitY, enabling fully dynamic theming, typography, and reusable UI components ensuring seamless adaptability across mobile applications.',
-    technologies: ['Flutter', 'Dart', 'Design Tokens', 'Dynamic Theming'],
+    technologies: ['Flutter', 'Dart', 'Design Tokens', 'Dynamic Theming', 'Android', 'Jetpack Compose'],
     category: 'government',
     logo: '/projects/UX4G/ux4g logo.png',
     images: ['/projects/UX4G/ux4g logo.png'],
+    packageUrl: 'https://pub.dev/packages/ux4g_flutter_design_system',
     features: [
       'Fully dynamic theming system',
       'Reusable UI component library',
@@ -150,12 +152,12 @@ export const projects: Project[] = [
     id: 'nbt',
     title: 'NBT',
     shortDescription: 'National Book Trust — Online book purchasing with Paytm payment integration',
-    fullDescription: 'Developed and maintained an online book purchasing application enabling users to browse, purchase, and read digital books seamlessly. Integrated Paytm Payment Gateway for secure in-app purchases. Implemented PDF viewing, bookmarking, and resume-reading functionality.',
-    technologies: ['Android Kotlin', 'Paytm SDK', 'PDF Viewer', 'MVVM'],
+    fullDescription: 'Developed and maintained an online book purchasing application enabling users to browse, purchase, and read digital books seamlessly. Integrated Paytm Payment Gateway for secure in-app purchases. Create PDF viewing, bookmarking, and resume-reading functionality.',
+    technologies: ['Android Kotlin', 'React Native', 'Paytm SDK', 'PDF Viewer', 'MVVM'],
     category: 'government',
     logo: '/projects/NBT/nbt logo.png',
     images: ['/projects/NBT/nbt home.png', '/projects/NBT/nbt logo.png'],
-    playStoreUrl: 'https://play.google.com/store/apps/details?id=nbt.app',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.nbt.bookreader&pcampaignid=web_share',
     features: [
       'Book browsing & purchasing',
       'Paytm payment gateway',
@@ -173,7 +175,7 @@ export const projects: Project[] = [
     category: 'government',
     logo: '/projects/NCS/ncs logo.png',
     images: ['/projects/NCS/ncs home.png', '/projects/NCS/ncs login.png'],
-    playStoreUrl: 'https://play.google.com/store/apps/details?id=ncs.app',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.gov.ncs&pcampaignid=web_share',
     features: [
       'Multi-sector job search',
       'Profile-based recommendations',
@@ -187,10 +189,11 @@ export const projects: Project[] = [
     title: 'IAS Community',
     shortDescription: 'IAS Association community management with events and member directory',
     fullDescription: 'Internal application for IAS Association community management with events and member directory. Built with modern architecture patterns for secure government communications.',
-    technologies: ['Android Kotlin', 'MVVM', 'Firebase', 'REST APIs'],
+    technologies: ['React Native', 'MVVM', 'TypeScript', 'REST APIs'],
     category: 'government',
     logo: '/projects/IAS/logo.png',
     images: ['/projects/IAS/screen1.png', '/projects/IAS/screen2.png'],
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.iascamobile&pcampaignid=web_share',
     features: [
       'Member directory',
       'Event management',
@@ -204,7 +207,7 @@ export const projects: Project[] = [
     title: 'Longa Lotto',
     shortDescription: 'Online lottery gaming with draw and instant games — Flutter & Kotlin',
     fullDescription: 'Online lottery gaming application with draw and instant games. Users enjoy diverse gaming options within a seamless interface. Facilitated Deeplink and Push Notification integration with seamless API data exchange.',
-    technologies: ['Flutter', 'Kotlin', 'Sunmi SDK', 'Telpo SDK', 'MVVM'],
+    technologies: ['Flutter', 'Kotlin', 'Sunmi SDK', 'Telpo SDK', 'MVVM', 'roomDB'],
     category: 'lottery',
     logo: '/projects/Longa_Lotto/logo.webp',
     images: ['/projects/Longa_Lotto/longa splash.png', '/projects/Longa_Lotto/screen1.JPEG'],
@@ -221,7 +224,7 @@ export const projects: Project[] = [
     title: 'Boom Lotto',
     shortDescription: 'Lottery gaming platform with POS printing & scanning functionality',
     fullDescription: 'Lottery gaming application designed for both mobile and POS devices with integrated printing and scanning functionality. Built for seamless transaction processing on Sunmi devices.',
-    technologies: ['Android', 'Kotlin', 'Sunmi SDK', 'MVVM'],
+    technologies: ['Android', 'Kotlin', 'Sunmi SDK', 'MVVM', 'socket', 'roomDB'],
     category: 'lottery',
     logo: '/projects/Boom_Lotto/ic_icon_boom.png',
     images: ['/projects/Boom_Lotto/home_screen.png', '/projects/Boom_Lotto/game_screen.jpeg', '/projects/Boom_Lotto/bg_splash.png'],
@@ -238,10 +241,17 @@ export const projects: Project[] = [
     title: 'UNL',
     shortDescription: 'Lottery sales management on Sunmi POS with printing & scanning',
     fullDescription: 'Managed maintenance and enhancements for seamless lottery sales. Integrated printing and scanning functionality for optimized transaction processes. Maintained and enhanced a Java-based Android app for Sunmi POS devices.',
-    technologies: ['Java', 'Kotlin', 'Sunmi SDK', 'MVVM'],
+    technologies: ['Java', 'Kotlin', 'Sunmi SDK', 'MVVM', 'Google ML Kit'],
     category: 'lottery',
     logo: '/projects/UNL/unl logo.png',
-    images: ['/projects/UNL/unl splash.png', '/projects/UNL/unl page.JPEG', '/projects/UNL/unl ticket sale.png'],
+    images: [
+      '/projects/UNL/unl splash.png',
+      '/projects/UNL/unl page.JPEG',
+      '/projects/UNL/unl ticket sale.png',
+      '/projects/UNL/unl print slip for pos.JPEG',
+      '/projects/UNL/unl  account statement.png',
+      '/projects/UNL/Screenshot 2026-06-08 114945.png'
+    ],
     features: [
       'Lottery ticket sales',
       'Receipt printing',
@@ -255,10 +265,14 @@ export const projects: Project[] = [
     title: 'BR Lotto',
     shortDescription: 'Brazil lottery gaming application with local market optimization',
     fullDescription: 'Lottery gaming application specifically designed for the Brazilian market. Features localized gaming experience with region-specific lottery formats.',
-    technologies: ['Android', 'Kotlin', 'MVVM', 'REST APIs'],
+    technologies: ['Android', 'Kotlin', 'MVVM', 'REST APIs', 'Google ML Kit'],
     category: 'lottery',
     logo: '/projects/BR-Lotto/splash_logo.png',
-    images: ['/projects/BR-Lotto/splash_bg.png', '/projects/BR-Lotto/splash_logo.png'],
+    images: [
+      '/projects/BR-Lotto/splash_bg.png',
+      '/projects/BR-Lotto/splash_logo.png',
+      '/projects/UNL/unl print slip for pos.JPEG'
+    ],
     features: [
       'Localized lottery games',
       'Brazilian market specific',
@@ -271,7 +285,7 @@ export const projects: Project[] = [
     title: 'WLS Retail',
     shortDescription: 'Retail lottery application for wide-area network lottery systems',
     fullDescription: 'Retail-focused lottery application built for wide-area lottery systems. Supports multiple POS devices and features comprehensive transaction management.',
-    technologies: ['Kotlin', 'Flutter', 'Sunmi SDK', 'MVVM'],
+    technologies: ['Kotlin', 'Flutter', 'Sunmi SDK', 'MVVM', 'Google ML Kit'],
     category: 'lottery',
     logo: '/projects/WLS_Retail/splash_logo.png',
     images: ['/projects/WLS_Retail/screen 1.png', '/projects/WLS_Retail/screen 2.png', '/projects/WLS_Retail/screen 3.png'],
@@ -287,7 +301,7 @@ export const projects: Project[] = [
     title: 'NLB + WinWay',
     shortDescription: 'National Lottery Board application with dual-mode gameplay',
     fullDescription: 'Combined lottery platform supporting both NLB and WinWay lottery formats. Features splash screen login, comprehensive game management, and multi-format support.',
-    technologies: ['Android', 'Kotlin', 'MVVM', 'POS SDK'],
+    technologies: ['Android', 'Kotlin', 'MVVM', 'POS SDK', 'Google ML Kit', 'socket'],
     category: 'lottery',
     logo: '/projects/NLB_+WinWay/login_logo.png',
     images: ['/projects/NLB_+WinWay/splash.png', '/projects/NLB_+WinWay/screen_1.png', '/projects/NLB_+WinWay/screen_2.png'],
@@ -315,6 +329,21 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'mabrook',
+    title: 'Mabrook',
+    shortDescription: 'Lottery gaming platform',
+    fullDescription: 'Lottery gaming platform with comprehensive features and seamless user experience.',
+    technologies: ['Android', 'Kotlin', 'MVVM'],
+    category: 'lottery',
+    logo: '/projects/mabrook/mask_group_1.png',
+    images: ['/projects/mabrook/splash.png'],
+    features: [
+      'Lottery gaming interface',
+      'Transaction management',
+      'Secure gameplay',
+    ],
+  },
+  {
     id: 'karza-house',
     title: 'Karza House',
     shortDescription: 'Enterprise lottery management platform',
@@ -322,12 +351,47 @@ export const projects: Project[] = [
     technologies: ['Android', 'Kotlin', 'MVVM', 'REST APIs'],
     category: 'enterprise',
     logo: '/projects/KarzaHouse/logo.png',
-    images: ['/projects/KarzaHouse/Homepage – 1.png'],
+    images: ['/projects/KarzaHouse/Splash – 5.png', '/projects/KarzaHouse/Homepage – 1.png'],
     features: [
       'Enterprise management',
       'Admin dashboard',
       'User gaming interface',
       'Analytics & reporting',
+    ],
+  },
+  {
+    id: 'ssspltd',
+    title: 'SSSPLTD',
+    shortDescription: 'Inventory management and ledger tracking application',
+    fullDescription: 'An app for users to manage inventory and track ledgers. Fixed legacy bugs, optimized various scenarios, and successfully republished the application.',
+    technologies: ['Android', 'Java', 'Kotlin', 'Bug Fixing'],
+    category: 'enterprise',
+    logo: '/projects/SSSPLTD/ssspltd_logo.webp',
+    images: ['/projects/SSSPLTD/screen1.png', '/projects/SSSPLTD/screen2.png'],
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.syber.ssspltd&pcampaignid=web_share',
+    features: [
+      'Inventory management',
+      'Ledger tracking',
+      'Bug fixes & optimization',
+      'Application republishing',
+    ],
+  },
+  {
+    id: 'sss-quick',
+    title: 'SSS Quick',
+    shortDescription: 'Digital order acceptance application across India',
+    fullDescription: 'A digital order acceptance application scaling across India. Completely migrated the legacy application from Java to Kotlin, integrated new APIs, implemented new user flows, and successfully published it on the Google Play Store.',
+    technologies: ['Android', 'Kotlin', 'REST APIs', 'Migration'],
+    category: 'enterprise',
+    logo: '/projects/SSSQuick/logo.png',
+    images: ['/projects/SSSQuick/splash.png', '/projects/SSSQuick/home.png', '/projects/SSSQuick/order.png'],
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.ssspvtltd.quick&pcampaignid=web_share',
+    features: [
+      'Digital order acceptance',
+      'Java to Kotlin migration',
+      'API integration',
+      'New user flows',
+      'Play Store deployment',
     ],
   },
 ]

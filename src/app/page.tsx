@@ -26,7 +26,7 @@ export default function Home() {
       <Navigation />
 
       {/* Sections */}
-      <div className="relative z-10">
+      <div className="relative">
         <Hero />
         <About />
         <Skills />
