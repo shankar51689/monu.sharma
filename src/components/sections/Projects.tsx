@@ -3,7 +3,7 @@
 import { useRef, useState } from 'react'
 import { motion, useInView, AnimatePresence } from 'framer-motion'
 import { projects, Project } from '@/data/portfolio'
-import { X, ExternalLink, ChevronLeft, ChevronRight, Landmark, Dices, Building2 } from 'lucide-react'
+import { X, ExternalLink, ChevronLeft, ChevronRight, Landmark, Dices, Building2, BookOpen } from 'lucide-react'
 
 function ProjectCard({ project, onClick }: { project: Project; onClick: () => void }) {
   return (
@@ -73,6 +73,48 @@ function ProjectCard({ project, onClick }: { project: Project; onClick: () => vo
             </span>
           )}
         </div>
+
+        {/* External links on card */}
+        {(project.docsUrl || project.packageUrl || project.playStoreUrl) && (
+          <div className="flex items-center gap-3 mt-3 pt-3 border-t border-white/5">
+            {project.docsUrl && (
+              <a
+                href={project.docsUrl}
+                target="_blank"
+                rel="noreferrer"
+                onClick={(e) => e.stopPropagation()}
+                className="inline-flex items-center gap-1 text-[0.7rem] font-mono text-emerald-400 hover:text-emerald-300 transition-colors"
+              >
+                <BookOpen size={11} />
+                Docs
+              </a>
+            )}
+            {project.packageUrl && (
+              <a
+                href={project.packageUrl}
+                target="_blank"
+                rel="noreferrer"
+                onClick={(e) => e.stopPropagation()}
+                className="inline-flex items-center gap-1 text-[0.7rem] font-mono text-secondary hover:text-secondary/80 transition-colors"
+              >
+                <ExternalLink size={11} />
+                pub.dev
+              </a>
+            )}
+            {project.playStoreUrl && (
+              <a
+                href={project.playStoreUrl}
+                target="_blank"
+                rel="noreferrer"
+                onClick={(e) => e.stopPropagation()}
+                className="inline-flex items-center gap-1 text-[0.7rem] font-mono text-primary hover:text-primary/80 transition-colors"
+              >
+                <ExternalLink size={11} />
+                Play Store
+              </a>
+            )}
+          </div>
+        )}
       </div>
     </motion.div>
   )
@@ -239,6 +281,19 @@ function ProjectExpanded({ project, onClose }: { project: Project; onClose: () =
 
           {/* Links Container */}
           <div className="flex flex-wrap gap-3">
+            {/* Documentation Site Link */}
+            {project.docsUrl && (
+              <a
+                href={project.docsUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-sm font-medium hover:shadow-lg hover:shadow-emerald-500/25 transition-all"
+              >
+                <BookOpen size={14} />
+                Documentation Site
+              </a>
+            )}
+
             {/* Play Store Link */}
             {project.playStoreUrl && (
               <a

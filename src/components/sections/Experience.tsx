@@ -55,8 +55,8 @@ export default function Experience() {
               {/* Timeline dot */}
               <div className="absolute left-[12px] md:left-1/2 md:-translate-x-1/2 w-[18px] h-[18px] rounded-full z-10">
                 <div className={`w-full h-full rounded-full ${exp.type === 'current'
-                    ? 'bg-green-400 shadow-lg shadow-green-400/40'
-                    : 'bg-gradient-to-br from-primary to-secondary'
+                  ? 'bg-green-400 shadow-lg shadow-green-400/40'
+                  : 'bg-gradient-to-br from-primary to-secondary'
                   } flex items-center justify-center`}>
                   <div className="w-2 h-2 rounded-full bg-neutral-950" />
                 </div>

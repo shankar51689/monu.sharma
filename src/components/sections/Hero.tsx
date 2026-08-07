@@ -269,7 +269,7 @@ export default function Hero() {
             >
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-tertiary animate-pulse" />
-                <span className="text-xs font-mono font-semibold text-neutral-200 tracking-wide">4+ Years Exp</span>
+                <span className="text-xs font-mono font-semibold text-neutral-200 tracking-wide">5 Years Exp</span>
               </div>
             </motion.div>
           </motion.div>

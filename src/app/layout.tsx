@@ -4,7 +4,7 @@ import './globals.css'
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3001'),
   title: 'Monu Sharma — Mobile App Developer',
-  description: 'Mobile Application Developer with 4+ years of experience building scalable applications using Android (Kotlin, Java), Flutter, and React Native.',
+  description: 'Mobile Application Developer with 5 years of experience building scalable applications using Android (Kotlin, Java), Flutter, and React Native.',
   keywords: ['Mobile Developer', 'Android', 'Flutter', 'React Native', 'Kotlin', 'Portfolio'],
   authors: [{ name: 'Monu Sharma' }],
   openGraph: {

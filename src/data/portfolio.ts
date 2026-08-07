@@ -3,7 +3,7 @@ export const personalInfo = {
   initials: 'MS',
   role: 'Mobile Application Developer',
   tagline: 'Building Scalable Mobile Experiences',
-  description: 'Mobile Application Developer with 4+ years of experience in building scalable and high-performance applications using Android (Kotlin, Java), Flutter, and React Native. Experienced in developing 15+ applications from scratch for multiple devices including POS, Mobile, and Tablets.',
+  description: 'Mobile Application Developer with 5 years of experience in building scalable and high-performance applications using Android (Kotlin, Java), Flutter, and React Native. Experienced in developing 15+ applications from scratch for multiple devices including POS, Mobile, and Tablets.',
   phone: '+91 7683074465',
   email: 'monu40128@gmail.com',
   location: 'Sector-49, Noida, U.P',
@@ -31,7 +31,7 @@ export const education = [
 
 export const experience = [
   {
-    title: 'Flutter Developer',
+    title: 'SDE - II ( Mobile Developer )',
     company: 'Netoyed (Grapes Telecom Pvt Ltd)',
     location: 'Noida',
     period: 'Jan 2025 — Present',
@@ -109,6 +109,7 @@ export interface Project {
   images: string[]
   playStoreUrl?: string
   packageUrl?: string
+  docsUrl?: string
   features: string[]
 }
 
@@ -134,15 +135,17 @@ export const projects: Project[] = [
     id: 'ux4g',
     title: 'UX4G Design System',
     shortDescription: 'Mobile design system for MeitY with dynamic theming and reusable components',
-    fullDescription: 'Building a scalable and configurable design system from scratch for the Government of India under MeitY, enabling fully dynamic theming, typography, and reusable UI components ensuring seamless adaptability across mobile applications.',
-    technologies: ['Flutter', 'Dart', 'Design Tokens', 'Dynamic Theming', 'Android', 'Jetpack Compose'],
+    fullDescription: 'Building a scalable and configurable design system from scratch for the Government of India under MeitY, enabling fully dynamic theming, typography, and reusable UI components ensuring seamless adaptability across mobile applications. Built the official interactive documentation site in Flutter using Widgetbook.',
+    technologies: ['Flutter', 'React Native', 'Design Tokens', 'Dynamic Theming', 'Widgetbook', 'Android', 'Jetpack Compose'],
     category: 'government',
     logo: '/projects/UX4G/ux4g logo.png',
     images: ['/projects/UX4G/ux4g logo.png'],
     packageUrl: 'https://pub.dev/packages/ux4g_flutter_design_system',
+    docsUrl: 'https://doc.ux4g.gov.in/flutter',
     features: [
       'Fully dynamic theming system',
       'Reusable UI component library',
+      'Interactive Widgetbook documentation site',
       'Design tokens architecture',
       'Cross-app adaptability',
       'Government compliance ready',
@@ -397,7 +400,7 @@ export const projects: Project[] = [
 ]
 
 export const stats = [
-  { label: 'Years Experience', value: '4+', icon: '⏱️' },
+  { label: 'Years Experience', value: '5', icon: '⏱️' },
   { label: 'Apps Developed', value: '15+', icon: '🚀' },
   { label: 'Govt Projects', value: '5+', icon: '🏛️' },
   { label: 'Technologies', value: '10+', icon: '⚡' },

@@ -21,7 +21,7 @@ export default function About() {
         >
           <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
             {[
-              { icon: <Clock size={20} />, value: '4+', label: 'Years Experience', color: 'text-primary', accent: 'from-primary/60 to-primary/0' },
+              { icon: <Clock size={20} />, value: '5', label: 'Years Experience', color: 'text-primary', accent: 'from-primary/60 to-primary/0' },
               { icon: <Smartphone size={20} />, value: '15+', label: 'Apps Developed', color: 'text-secondary', accent: 'from-secondary/60 to-secondary/0' },
               { icon: <Building2 size={20} />, value: '5+', label: 'Govt Projects', color: 'text-tertiary', accent: 'from-tertiary/60 to-tertiary/0' },
               { icon: <Layers size={20} />, value: '10+', label: 'Technologies', color: 'text-orange-400', accent: 'from-orange-400/60 to-orange-400/0' },
@@ -71,7 +71,7 @@ export default function About() {
           </h2>
           <p className="text-neutral-400 mt-4 max-w-xl leading-relaxed">
             Mobile Application Developer specializing in enterprise & government applications.
-            4+ years of experience building scalable systems across Android, Flutter, and React Native.
+            5 years of experience building scalable systems across Android, Flutter, and React Native.
           </p>
         </motion.div>
 
