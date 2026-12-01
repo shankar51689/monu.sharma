@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'Monu Sharma' }],
   openGraph: {
     title: 'Monu Sharma — Mobile App Developer',
-    description: 'Building scalable mobile applications for Government & Enterprise',
+    description: 'Android, Flutter and React Native apps for government services and POS terminals.',
     type: 'website',
   },
 }
@@ -20,17 +20,23 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className="scroll-smooth overflow-x-hidden">
+    <html lang="en" suppressHydrationWarning>
       <head>
-        <link rel="preconnect" href="https://api.fontshare.com" />
+        {/* Runs before paint: enables reveal animations and applies the saved or system theme (no flash) */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){var d=document.documentElement;d.classList.add('js');var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))d.classList.add('dark')})()",
+          }}
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&f[]=cabinet-grotesk@100,200,300,400,500,700,800,900&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap"
           rel="stylesheet"
         />
       </head>
-      <body className="noise-overlay overflow-x-hidden">
-        {children}
-      </body>
+      <body className="bg-paper text-ink font-body">{children}</body>
     </html>
   )
 }

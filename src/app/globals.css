@@ -2,244 +2,317 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
-
+/* ===== Theme tokens (RGB channels, used by tailwind.config.js) ===== */
 :root {
-  --font-clash: 'Clash Display', sans-serif;
-  --font-cabinet: 'Cabinet Grotesk', sans-serif;
-  --font-jetbrains: 'JetBrains Mono', monospace;
+  color-scheme: light;
+  --paper: 246 247 249;
+  --surface: 255 255 255;
+  --ink: 20 32 51;
+  --ink-soft: 59 71 90;
+  --ink-muted: 100 112 132;
+  --line: 226 230 236;
+  --marigold: 240 160 25;
+  --marigold-soft: 253 241 220;
+  --marigold-deep: 154 91 0;
+  --night: 15 27 45;
+  --night-raised: 24 38 59;
+  --night-line: 38 53 76;
+  --night-text: 201 210 223;
+  --snow: 246 247 249;
 
-  --primary: #10B981;
-  --secondary: #059669;
-  --tertiary: #6EE7B7;
-  --bg-dark: #0C1210;
-  --card: #131B18;
-  --card-elevated: #1A2420;
-  --border: rgba(110, 231, 183, 0.08);
-  --text-primary: #E8F0EC;
-  --text-secondary: #8B9F95;
-  --glow-primary: rgba(16, 185, 129, 0.25);
-  --glow-secondary: rgba(5, 150, 105, 0.25);
-  --glow-tertiary: rgba(110, 231, 183, 0.2);
+  --shadow-lift: 0 18px 40px -24px rgba(20, 32, 51, 0.35);
+  --media-bg: linear-gradient(160deg, #EEF1F5 0%, #E6EBF2 60%, #FCEBCB 140%);
+  --hero-dot: #CBD2DC;
+  --hero-glow: #FCE3B4;
+  --selection: #FDE3B0;
 }
 
-@font-face {
-  font-family: 'Clash Display';
-  src: url('https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap') format('woff2');
-  font-display: swap;
-}
+/* Same navy + marigold palette, flipped for low light */
+.dark {
+  color-scheme: dark;
+  --paper: 11 18 32;
+  --surface: 19 29 46;
+  --ink: 232 237 245;
+  --ink-soft: 182 192 207;
+  --ink-muted: 136 150 170;
+  --line: 37 50 72;
+  --marigold: 240 160 25;
+  --marigold-soft: 58 42 12;
+  --marigold-deep: 246 180 61;
+  --night: 7 12 22;
+  --night-raised: 17 27 44;
+  --night-line: 34 48 70;
+  --night-text: 190 200 214;
 
-@font-face {
-  font-family: 'Cabinet Grotesk';
-  src: url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@100,200,300,400,500,700,800,900&display=swap') format('woff2');
-  font-display: swap;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  --shadow-lift: 0 18px 40px -20px rgba(0, 0, 0, 0.6);
+  --media-bg: linear-gradient(160deg, #18243A 0%, #142033 60%, #3A2A0C 150%);
+  --hero-dot: #24324A;
+  --hero-glow: rgba(240, 160, 25, 0.16);
+  --selection: rgba(240, 160, 25, 0.35);
 }
 
 html {
   scroll-behavior: smooth;
-  scrollbar-width: thin;
-  scrollbar-color: var(--primary) var(--bg-dark);
+  scroll-padding-top: 80px;
   overflow-x: hidden;
 }
 
 body {
-  background: var(--bg-dark);
-  color: var(--text-primary);
-  font-family: var(--font-cabinet);
-  overflow-x: hidden;
+  background: rgb(var(--paper));
+  color: rgb(var(--ink));
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: 'Instrument Sans', system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  width: 100%;
-  max-width: 100vw;
+  overflow-x: hidden;
 }
 
-::-webkit-scrollbar {
-  width: 6px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--bg-dark);
-}
-
-::-webkit-scrollbar-thumb {
-  background: linear-gradient(var(--primary), var(--secondary));
-  border-radius: 3px;
-}
-
-::selection {
-  background: rgba(16, 185, 129, 0.25);
-  color: var(--text-primary);
-}
-
-/* ===== FLOATING CODE SNIPPETS BACKGROUND ===== */
-.floating-code {
-  position: absolute;
-  font-family: var(--font-jetbrains);
-  font-size: 0.7rem;
-  color: rgba(107, 116, 144, 0.15);
-  pointer-events: none;
-  white-space: nowrap;
-  z-index: 0;
-  animation: float-code 20s linear infinite;
-}
-
-@keyframes float-code {
-  0% {
-    transform: translateY(100vh) rotate(0deg);
-    opacity: 0;
-  }
-
-  10% {
-    opacity: 1;
-  }
-
-  90% {
-    opacity: 1;
-  }
-
-  100% {
-    transform: translateY(-100vh) rotate(5deg);
-    opacity: 0;
-  }
-}
-
-/* ===== GLOW EFFECTS ===== */
-.glow-blue {
-  box-shadow: 0 0 20px var(--glow-primary), 0 0 60px rgba(16, 185, 129, 0.08);
-}
-
-.glow-purple {
-  box-shadow: 0 0 20px var(--glow-secondary), 0 0 60px rgba(5, 150, 105, 0.08);
-}
-
-.glow-cyan {
-  box-shadow: 0 0 20px var(--glow-tertiary), 0 0 60px rgba(110, 231, 183, 0.06);
-}
-
-.text-gradient {
-  background: linear-gradient(135deg, var(--primary), var(--secondary), var(--tertiary));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.text-gradient-blue {
-  background: linear-gradient(135deg, var(--primary), var(--tertiary));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-/* ===== GLASS MORPHISM ===== */
-.glass {
-  background: rgba(12, 18, 16, 0.75);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid var(--border);
-}
-
-.glass-elevated {
-  background: rgba(19, 27, 24, 0.85);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
-  border: 1px solid rgba(110, 231, 183, 0.06);
-}
-
-/* ===== NOISE TEXTURE OVERLAY ===== */
-.noise-overlay::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  opacity: 0.015;
-  z-index: 9999;
-  pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-}
-
-/* ===== TERMINAL STYLE ===== */
-.terminal {
-  background: rgba(12, 18, 16, 0.92);
-  border: 1px solid rgba(110, 231, 183, 0.06);
-  border-radius: 12px;
-  overflow: hidden;
-  font-family: var(--font-jetbrains);
-}
-
-.terminal-header {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 12px 16px;
-  background: rgba(0, 0, 0, 0.4);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
-}
-
-.terminal-dot {
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-}
-
-.terminal-body {
-  padding: 16px 20px;
-  font-size: 0.8rem;
-  line-height: 1.8;
-  color: var(--text-secondary);
-}
-
-/* ===== SECTION STYLES ===== */
-.section-label {
-  display: inline-block;
-  font-family: var(--font-jetbrains);
-  font-size: 0.8rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  color: var(--tertiary);
-  background: rgba(52, 211, 153, 0.08);
-  border: 1px solid rgba(52, 211, 153, 0.2);
-  padding: 8px 24px;
-  border-radius: 50px;
-  box-shadow: 0 0 15px rgba(52, 211, 153, 0.1) inset, 0 0 20px rgba(52, 211, 153, 0.1);
-  backdrop-filter: blur(8px);
-}
-
-.section-title {
-  font-family: var(--font-clash);
-  font-weight: 700;
+h1, h2, h3, h4 {
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  letter-spacing: -0.02em;
   line-height: 1.1;
 }
 
-/* ===== ANIMATED GRADIENT BORDER ===== */
-.gradient-border {
+::selection {
+  background: var(--selection);
+  color: rgb(var(--ink));
+}
+
+:focus-visible {
+  outline: 2px solid rgb(var(--marigold));
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Marigold underline used under the section titles */
+.title-rule {
+  display: block;
+  width: 44px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgb(var(--marigold));
+  margin-bottom: 20px;
+}
+
+/* Phone frame around real app screenshots */
+.phone {
+  aspect-ratio: 9 / 19;
+  border-radius: 34px;
+  padding: 8px;
+  background: #1B2638;
+  box-shadow: 0 30px 60px -20px rgba(20, 32, 51, 0.35), 0 12px 24px -12px rgba(20, 32, 51, 0.25);
+}
+
+/* In dark mode the frame needs an edge so it does not melt into the page */
+.dark .phone {
+  background: #22314A;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 30px 60px -20px rgba(0, 0, 0, 0.7);
+}
+
+/* Swipeable rows on phones: keep scrolling, hide the bar */
+.no-scrollbar {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Tinted backdrop behind project screenshots */
+.media-bg {
+  background: var(--media-bg);
+}
+
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 27px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.phone-screen {
   position: relative;
 }
 
-.gradient-border::before {
-  content: '';
+/* Absolute so the screenshot's pixel size never stretches the frame */
+.phone-screen img {
   position: absolute;
-  inset: -2px;
-  border-radius: inherit;
-  background: conic-gradient(from 0deg, var(--primary), var(--secondary), var(--tertiary), var(--primary));
-  animation: spin 4s linear infinite;
-  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
 }
 
-@keyframes spin {
+/* ===== Hero phones: pure CSS so they appear before JS loads ===== */
+.hero-phone {
+  position: absolute;
+  transform: translate(var(--x), var(--y)) rotate(var(--r));
+  animation: fan-in 1s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--d, 0s);
+}
+
+@keyframes fan-in {
+  from {
+    opacity: 0;
+    transform: translate(0, 70px) rotate(0deg) scale(0.94);
+  }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(1);
   }
 }
 
-/* ===== RESPONSIVE ===== */
-@media (max-width: 768px) {
-  .section-title {
-    font-size: clamp(1.8rem, 6vw, 2.5rem);
+/* Each motion lives on its own wrapper so transforms never fight each other */
+.hero-phone {
+  will-change: transform, opacity;
+}
+
+.parallax {
+  transform: translate3d(calc(var(--px, 0) * var(--depth, 0) * 1px), calc(var(--py, 0) * var(--depth, 0) * 1px), 0);
+  will-change: transform;
+}
+
+.chip-in {
+  animation: chip-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--d, 0s);
+}
+
+@keyframes chip-in {
+  from { opacity: 0; transform: translate3d(0, 18px, 0) scale(0.94); }
+  to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+.bob {
+  animation: bob var(--bob-time, 6s) cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  animation-delay: var(--bob-delay, 0s);
+  will-change: transform;
+}
+
+@keyframes bob {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, var(--bob-dist, -7px), 0); }
+}
+
+/* Project card screens lift one after another on hover */
+.card-screen {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--i, 0) * 50ms);
+}
+
+.group:hover .card-screen {
+  transform: translateY(-6px);
+}
+
+/* ===== Hero text entrance (CSS, runs immediately) ===== */
+.rise {
+  animation: rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--d, 0s);
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: none; }
+}
+
+.draw-line {
+  stroke-dasharray: 320;
+  stroke-dashoffset: 320;
+  animation: draw 0.9s 0.7s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+@keyframes draw {
+  to { stroke-dashoffset: 0; }
+}
+
+/* ===== Scroll reveal (only hides content once JS is running) ===== */
+html.js .reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--d, 0s);
+}
+
+html.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ===== Skills marquee ===== */
+.marquee {
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 38s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+/* Career bars grow from the left when revealed */
+.career-bar {
+  transform: translateY(-50%) scaleX(1);
+  transform-origin: left center;
+}
+
+html.js .career-bar {
+  transform: translateY(-50%) scaleX(0);
+  transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.3s;
+}
+
+html.js .is-visible .career-bar {
+  transform: translateY(-50%) scaleX(1);
+}
+
+/* Experience timeline line grows when revealed */
+.timeline-line {
+  transform-origin: top;
+  transform: scaleY(1);
+}
+
+html.js .timeline-line {
+  transform: scaleY(0);
+  transition: transform 1.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.js .is-visible .timeline-line {
+  transform: scaleY(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  html.js .timeline-line {
+    transform: none;
+  }
+
+  .parallax {
+    transform: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }

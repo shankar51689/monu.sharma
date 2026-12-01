@@ -8,7 +8,11 @@
 
 # next.js
 /.next/
+/.next-preview/
 /out/
+
+# Playwright MCP scratch files
+/.playwright-mcp/
 
 # production
 /build

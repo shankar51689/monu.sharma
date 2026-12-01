@@ -1,159 +1,118 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
 import { Menu, X, Download } from 'lucide-react'
 import { personalInfo } from '@/data/portfolio'
+import ThemeToggle from '@/components/ThemeToggle'
 
 const navLinks = [
-  { name: 'Home', href: '#hero' },
-  { name: 'About', href: '#about' },
-  { name: 'Skills', href: '#skills' },
   { name: 'Experience', href: '#experience' },
-  { name: 'Projects', href: '#projects' },
+  { name: 'Work', href: '#projects' },
+  { name: 'Skills', href: '#skills' },
+  { name: 'About', href: '#about' },
   { name: 'Contact', href: '#contact' },
 ]
 
 export default function Navigation() {
   const [scrolled, setScrolled] = useState(false)
-  const [activeSection, setActiveSection] = useState('hero')
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const [activeSection, setActiveSection] = useState('')
+  const [open, setOpen] = useState(false)
 
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50)
-
-      const sections = navLinks.map(link => link.href.replace('#', ''))
-      for (let i = sections.length - 1; i >= 0; i--) {
-        const section = document.getElementById(sections[i])
-        if (section) {
-          const rect = section.getBoundingClientRect()
-          if (rect.top <= 200) {
-            setActiveSection(sections[i])
-            break
-          }
-        }
+    const onScroll = () => {
+      setScrolled(window.scrollY > 8)
+      let current = ''
+      for (const link of navLinks) {
+        const el = document.getElementById(link.href.slice(1))
+        if (el && el.getBoundingClientRect().top <= 140) current = link.href.slice(1)
       }
+      setActiveSection(current)
     }
-    window.addEventListener('scroll', handleScroll)
-    return () => window.removeEventListener('scroll', handleScroll)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
   return (
-    <>
-      <motion.nav
-        initial={{ y: -100, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-        className={`fixed top-5 left-1/2 -translate-x-1/2 z-[1000] rounded-full transition-all duration-500 ${
-          scrolled
-            ? 'glass-elevated shadow-lg shadow-black/20'
-            : 'glass'
-        }`}
-      >
-        <div className="flex items-center px-1.5 py-1.5">
-          {/* Logo */}
-          <a
-            href="#hero"
-            className="flex items-center gap-2 px-2 py-1 rounded-full hover:bg-white/5 transition-colors mr-0.5 group"
-          >
-            <div className="relative w-9 h-9 shrink-0">
-              {/* Animated glow ring */}
-              <div className="absolute inset-[-2px] rounded-xl bg-gradient-to-br from-primary via-secondary to-tertiary opacity-70 group-hover:opacity-100 blur-[3px] transition-opacity duration-500" />
-              {/* Logo body */}
-              <div className="relative w-full h-full rounded-xl bg-neutral-950 flex items-center justify-center overflow-hidden border border-white/10 group-hover:border-primary/30 transition-colors">
-                {/* Subtle inner gradient */}
-                <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-secondary/20 opacity-50" />
-                <span className="relative text-[0.6rem] font-bold font-mono tracking-tight">
-                  <span className="text-primary">&lt;</span>
-                  <span className="text-white drop-shadow-[0_0_8px_rgba(255,255,255,0.5)]">MS</span>
-                  <span className="text-tertiary">/&gt;</span>
-                </span>
-              </div>
-            </div>
-          </a>
+    <header
+      className={`fixed top-0 inset-x-0 z-[1000] transition-colors duration-300 ${
+        scrolled || open ? 'bg-paper/90 backdrop-blur-md border-b border-line' : 'bg-transparent border-b border-transparent'
+      }`}
+    >
+      <nav className="max-w-page mx-auto px-5 md:px-8 h-16 flex items-center justify-between">
+        <a href="#hero" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
+          <span className="w-8 h-8 rounded-lg bg-ink text-paper grid place-items-center font-display font-bold text-sm">
+            {personalInfo.initials}
+          </span>
+          <span className="font-display font-semibold text-[1.05rem] tracking-tight">{personalInfo.name}</span>
+        </a>
 
-          {/* Desktop Links */}
-          <div className="hidden md:flex items-center relative">
-            {navLinks.map((link) => (
+        <div className="hidden md:flex items-center gap-1">
+          {navLinks.map((link) => {
+            const active = activeSection === link.href.slice(1)
+            return (
               <a
                 key={link.name}
                 href={link.href}
-                className={`px-3 py-1.5 rounded-full text-[0.78rem] font-medium transition-all duration-300 relative whitespace-nowrap ${
-                  activeSection === link.href.replace('#', '')
-                    ? 'text-white'
-                    : 'text-neutral-400 hover:text-white'
+                className={`relative px-3 py-2 text-[0.95rem] transition-colors ${
+                  active ? 'text-ink' : 'text-ink-muted hover:text-ink'
                 }`}
               >
-                {activeSection === link.href.replace('#', '') && (
-                  <motion.div
-                    layoutId="nav-pill"
-                    className="absolute inset-0 bg-primary/15 border border-primary/30 rounded-full shadow-[0_0_15px_rgba(16,185,129,0.12)]"
-                    transition={{ type: 'spring', stiffness: 300, damping: 30 }}
-                  />
-                )}
-                <span className="relative z-10">{link.name}</span>
+                {link.name}
+                <span
+                  className={`absolute left-3 right-3 -bottom-0.5 h-[2px] rounded bg-marigold transition-transform origin-left ${
+                    active ? 'scale-x-100' : 'scale-x-0'
+                  }`}
+                />
               </a>
-            ))}
-          </div>
-
-          {/* Resume Button */}
+            )
+          })}
+          <ThemeToggle className="ml-2" />
           <a
             href={personalInfo.resumeUrl}
             download
-            className="hidden md:flex items-center gap-1.5 px-4 py-1.5 ml-1 rounded-full bg-primary text-neutral-950 text-[0.78rem] font-medium shadow-[0_0_15px_rgba(16,185,129,0.2)] hover:shadow-[0_0_25px_rgba(16,185,129,0.35)] transition-all duration-300 hover:-translate-y-0.5 shrink-0"
+            className="ml-2 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-ink text-paper text-sm font-medium hover:bg-ink-soft transition-colors"
           >
-            <Download size={13} />
-            <span>Resume</span>
+            <Download size={15} />
+            Resume
           </a>
-
-          {/* Mobile Menu Toggle */}
-          <button
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden p-2 text-neutral-300 hover:text-white transition-colors"
-          >
-            {mobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
-          </button>
         </div>
-      </motion.nav>
 
-      {/* Mobile Menu */}
-      <AnimatePresence>
-        {mobileMenuOpen && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[999] bg-neutral-950/98 backdrop-blur-xl flex flex-col items-center justify-center gap-6"
-          >
-            {navLinks.map((link, i) => (
-              <motion.a
-                key={link.name}
-                href={link.href}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: 20 }}
-                transition={{ delay: i * 0.08 }}
-                onClick={() => setMobileMenuOpen(false)}
-                className="font-display text-3xl font-semibold text-neutral-300 hover:text-white transition-colors"
-              >
-                {link.name}
-              </motion.a>
-            ))}
-            <motion.a
-              href={personalInfo.resumeUrl}
-              download
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.5 }}
-              className="mt-4 flex items-center gap-2 px-6 py-3 rounded-full bg-primary text-neutral-950 font-medium shadow-[0_0_20px_rgba(16,185,129,0.25)]"
+        <div className="md:hidden flex items-center gap-1">
+        <ThemeToggle />
+        <button
+          onClick={() => setOpen(!open)}
+          className="md:hidden p-2 -mr-2 text-ink"
+          aria-label={open ? 'Close menu' : 'Open menu'}
+          aria-expanded={open}
+        >
+          {open ? <X size={22} /> : <Menu size={22} />}
+        </button>
+        </div>
+      </nav>
+
+      {open && (
+        <div className="md:hidden border-t border-line bg-paper px-5 pb-6 pt-2">
+          {navLinks.map((link) => (
+            <a
+              key={link.name}
+              href={link.href}
+              onClick={() => setOpen(false)}
+              className="block py-3 font-display text-xl border-b border-line"
             >
-              <Download size={18} />
-              Download Resume
-            </motion.a>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </>
+              {link.name}
+            </a>
+          ))}
+          <a
+            href={personalInfo.resumeUrl}
+            download
+            className="mt-5 inline-flex items-center gap-2 px-5 py-3 rounded-full bg-ink text-paper font-medium"
+          >
+            <Download size={16} />
+            Download resume
+          </a>
+        </div>
+      )}
+    </header>
   )
 }

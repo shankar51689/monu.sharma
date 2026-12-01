@@ -1,0 +1,554 @@
+{
+  "/projects/Boom_Lotto/bg_splash.png": {
+    "src": "/opt/Boom_Lotto/bg_splash.webp",
+    "light": false,
+    "w": 375,
+    "h": 812
+  },
+  "/projects/Boom_Lotto/game_screen.jpeg": {
+    "src": "/opt/Boom_Lotto/game_screen.webp",
+    "light": false,
+    "w": 1080,
+    "h": 2340
+  },
+  "/projects/Boom_Lotto/home_screen.png": {
+    "src": "/opt/Boom_Lotto/home_screen.webp",
+    "light": false,
+    "w": 375,
+    "h": 916
+  },
+  "/projects/Boom_Lotto/ic_icon_boom.png": {
+    "src": "/opt/Boom_Lotto/ic_icon_boom.webp",
+    "light": false,
+    "w": 512,
+    "h": 512
+  },
+  "/projects/BR-Lotto/splash_bg.png": {
+    "src": "/opt/BR-Lotto/splash_bg.webp",
+    "light": false,
+    "w": 1080,
+    "h": 1920
+  },
+  "/projects/BR-Lotto/splash_logo.png": {
+    "src": "/opt/BR-Lotto/splash_logo.webp",
+    "light": true,
+    "w": 486,
+    "h": 467
+  },
+  "/projects/Camroon/cameroon_logo.png": {
+    "src": "/opt/Camroon/cameroon_logo.webp",
+    "light": false,
+    "w": 366,
+    "h": 108
+  },
+  "/projects/EPFO/epfo home.png": {
+    "src": "/opt/EPFO/epfo home.webp",
+    "light": false,
+    "w": 425,
+    "h": 901
+  },
+  "/projects/EPFO/epfo login.png": {
+    "src": "/opt/EPFO/epfo login.webp",
+    "light": false,
+    "w": 419,
+    "h": 854
+  },
+  "/projects/EPFO/epfo Select Language.png": {
+    "src": "/opt/EPFO/epfo Select Language.webp",
+    "light": false,
+    "w": 390,
+    "h": 844
+  },
+  "/projects/EPFO/epfo Walkthrough 1.png": {
+    "src": "/opt/EPFO/epfo Walkthrough 1.webp",
+    "light": false,
+    "w": 390,
+    "h": 844
+  },
+  "/projects/EPFO/epfologo.png": {
+    "src": "/opt/EPFO/epfologo.webp",
+    "light": false,
+    "w": 776,
+    "h": 776
+  },
+  "/projects/IAS/logo.png": {
+    "src": "/opt/IAS/logo.webp",
+    "light": false,
+    "w": 1536,
+    "h": 1536
+  },
+  "/projects/IAS/screen1.png": {
+    "src": "/opt/IAS/screen1.webp",
+    "light": false,
+    "w": 382,
+    "h": 829
+  },
+  "/projects/IAS/screen2.png": {
+    "src": "/opt/IAS/screen2.webp",
+    "light": false,
+    "w": 376,
+    "h": 820
+  },
+  "/projects/img.png": {
+    "src": "/opt/img.webp",
+    "light": false,
+    "w": 1024,
+    "h": 1536
+  },
+  "/projects/KarzaHouse/Homepage – 1.png": {
+    "src": "/opt/KarzaHouse/Homepage – 1.webp",
+    "light": false,
+    "w": 828,
+    "h": 1792
+  },
+  "/projects/KarzaHouse/logo.png": {
+    "src": "/opt/KarzaHouse/logo.webp",
+    "light": false,
+    "w": 348,
+    "h": 348
+  },
+  "/projects/Longa_Lotto/app_launch_Icon.png": {
+    "src": "/opt/Longa_Lotto/app_launch_Icon.webp",
+    "light": false,
+    "w": 406,
+    "h": 406
+  },
+  "/projects/Longa_Lotto/logo.webp": {
+    "src": "/opt/Longa_Lotto/logo.webp",
+    "light": false,
+    "w": 1144,
+    "h": 640
+  },
+  "/projects/Longa_Lotto/longa splash.png": {
+    "src": "/opt/Longa_Lotto/longa splash.webp",
+    "light": false,
+    "w": 1080,
+    "h": 2340
+  },
+  "/projects/Longa_Lotto/screen1.JPEG": {
+    "src": "/opt/Longa_Lotto/screen1.webp",
+    "light": false,
+    "w": 473,
+    "h": 1050
+  },
+  "/projects/mabrook/mask_group_1.png": {
+    "src": "/opt/mabrook/mask_group_1.webp",
+    "light": false,
+    "w": 615,
+    "h": 615
+  },
+  "/projects/mabrook/splash.png": {
+    "src": "/opt/mabrook/splash.webp",
+    "light": false,
+    "w": 1380,
+    "h": 2880
+  },
+  "/projects/NBT/nbt home.png": {
+    "src": "/opt/NBT/nbt home.webp",
+    "light": false,
+    "w": 190,
+    "h": 352
+  },
+  "/projects/NBT/nbt logo.png": {
+    "src": "/opt/NBT/nbt logo.webp",
+    "light": false,
+    "w": 451,
+    "h": 445
+  },
+  "/projects/NCS/ncs home.png": {
+    "src": "/opt/NCS/ncs home.webp",
+    "light": false,
+    "w": 161,
+    "h": 352
+  },
+  "/projects/NCS/ncs login.png": {
+    "src": "/opt/NCS/ncs login.webp",
+    "light": false,
+    "w": 412,
+    "h": 917
+  },
+  "/projects/NCS/ncs logo.png": {
+    "src": "/opt/NCS/ncs logo.webp",
+    "light": false,
+    "w": 246,
+    "h": 158
+  },
+  "/projects/NLB_+WinWay/login_logo.png": {
+    "src": "/opt/NLB_+WinWay/login_logo.webp",
+    "light": false,
+    "w": 558,
+    "h": 558
+  },
+  "/projects/NLB_+WinWay/screen_1.png": {
+    "src": "/opt/NLB_+WinWay/screen_1.webp",
+    "light": false,
+    "w": 638,
+    "h": 1358
+  },
+  "/projects/NLB_+WinWay/screen_2.png": {
+    "src": "/opt/NLB_+WinWay/screen_2.webp",
+    "light": false,
+    "w": 642,
+    "h": 1328
+  },
+  "/projects/NLB_+WinWay/splash.png": {
+    "src": "/opt/NLB_+WinWay/splash.webp",
+    "light": false,
+    "w": 1440,
+    "h": 2560
+  },
+  "/projects/profile_img.png": {
+    "src": "/opt/profile_img.webp",
+    "light": false,
+    "w": 1411,
+    "h": 1891
+  },
+  "/projects/sabanzuri/1.png": {
+    "src": "/opt/sabanzuri/1.webp",
+    "light": false,
+    "w": 111,
+    "h": 106
+  },
+  "/projects/sabanzuri/logo_1.png": {
+    "src": "/opt/sabanzuri/logo_1.webp",
+    "light": false,
+    "w": 111,
+    "h": 106
+  },
+  "/projects/sabanzuri/logo_2.png": {
+    "src": "/opt/sabanzuri/logo_2.webp",
+    "light": false,
+    "w": 228,
+    "h": 79
+  },
+  "/projects/sabanzuri/screen_1.jpeg": {
+    "src": "/opt/sabanzuri/screen_1.webp",
+    "light": false,
+    "w": 720,
+    "h": 1440
+  },
+  "/projects/sabanzuri/screen_2.jfif": {
+    "src": "/opt/sabanzuri/screen_2.webp",
+    "light": false,
+    "w": 1242,
+    "h": 2208
+  },
+  "/projects/sabanzuri/screen_3.jpeg": {
+    "src": "/opt/sabanzuri/screen_3.webp",
+    "light": false,
+    "w": 720,
+    "h": 1440
+  },
+  "/projects/sabanzuri/screen_4.png": {
+    "src": "/opt/sabanzuri/screen_4.webp",
+    "light": false,
+    "w": 720,
+    "h": 1440
+  },
+  "/projects/sabanzuri/splash.png": {
+    "src": "/opt/sabanzuri/splash.webp",
+    "light": false,
+    "w": 2160,
+    "h": 3840
+  },
+  "/projects/Scan_N_Play/scan_play_logo_round.png": {
+    "src": "/opt/Scan_N_Play/scan_play_logo_round.webp",
+    "light": false,
+    "w": 192,
+    "h": 192
+  },
+  "/projects/SSSPLTD/Screenshot 2026-06-10 095658.png": {
+    "src": "/opt/SSSPLTD/Screenshot 2026-06-10 095658.webp",
+    "light": false,
+    "w": 424,
+    "h": 763
+  },
+  "/projects/SSSPLTD/Screenshot 2026-06-10 095710.png": {
+    "src": "/opt/SSSPLTD/Screenshot 2026-06-10 095710.webp",
+    "light": false,
+    "w": 427,
+    "h": 760
+  },
+  "/projects/SSSPLTD/ssspltd_logo.webp": {
+    "src": "/opt/SSSPLTD/ssspltd_logo.webp",
+    "light": false,
+    "w": 480,
+    "h": 480
+  },
+  "/projects/SSSQuick/home.png": {
+    "src": "/opt/SSSQuick/home.webp",
+    "light": false,
+    "w": 350,
+    "h": 700
+  },
+  "/projects/SSSQuick/logo.png": {
+    "src": "/opt/SSSQuick/logo.webp",
+    "light": false,
+    "w": 480,
+    "h": 480
+  },
+  "/projects/SSSQuick/order.png": {
+    "src": "/opt/SSSQuick/order.webp",
+    "light": false,
+    "w": 350,
+    "h": 700
+  },
+  "/projects/SSSQuick/splash.png": {
+    "src": "/opt/SSSQuick/splash.webp",
+    "light": false,
+    "w": 350,
+    "h": 700
+  },
+  "/projects/UNL/1.png": {
+    "src": "/opt/UNL/1.webp",
+    "light": false,
+    "w": 166,
+    "h": 165
+  },
+  "/projects/UNL/Screenshot 2026-06-08 114945.png": {
+    "src": "/opt/UNL/Screenshot 2026-06-08 114945.webp",
+    "light": false,
+    "w": 229,
+    "h": 76
+  },
+  "/projects/UNL/unl  account statement.png": {
+    "src": "/opt/UNL/unl  account statement.webp",
+    "light": false,
+    "w": 1080,
+    "h": 2220
+  },
+  "/projects/UNL/unl logo.png": {
+    "src": "/opt/UNL/unl logo.webp",
+    "light": false,
+    "w": 166,
+    "h": 165
+  },
+  "/projects/UNL/unl page.JPEG": {
+    "src": "/opt/UNL/unl page.webp",
+    "light": false,
+    "w": 945,
+    "h": 2048
+  },
+  "/projects/UNL/unl print slip for pos.JPEG": {
+    "src": "/opt/UNL/unl print slip for pos.webp",
+    "light": false,
+    "w": 1624,
+    "h": 2165
+  },
+  "/projects/UNL/unl splash.png": {
+    "src": "/opt/UNL/unl splash.webp",
+    "light": false,
+    "w": 1080,
+    "h": 2340
+  },
+  "/projects/UNL/unl ticket sale.png": {
+    "src": "/opt/UNL/unl ticket sale.webp",
+    "light": false,
+    "w": 1080,
+    "h": 2220
+  },
+  "/projects/UX4G/android-accordion.png": {
+    "src": "/opt/UX4G/android-accordion.webp",
+    "light": false,
+    "w": 1440,
+    "h": 900
+  },
+  "/projects/UX4G/android-home.png": {
+    "src": "/opt/UX4G/android-home.webp",
+    "light": false,
+    "w": 1440,
+    "h": 900
+  },
+  "/projects/UX4G/android-migration.png": {
+    "src": "/opt/UX4G/android-migration.webp",
+    "light": false,
+    "w": 1440,
+    "h": 900
+  },
+  "/projects/UX4G/cmp-aadhaar-input.png": {
+    "src": "/opt/UX4G/cmp-aadhaar-input.webp",
+    "light": false,
+    "w": 821,
+    "h": 180
+  },
+  "/projects/UX4G/cmp-biometric.png": {
+    "src": "/opt/UX4G/cmp-biometric.webp",
+    "light": false,
+    "w": 821,
+    "h": 529
+  },
+  "/projects/UX4G/cmp-button.png": {
+    "src": "/opt/UX4G/cmp-button.webp",
+    "light": false,
+    "w": 821,
+    "h": 175
+  },
+  "/projects/UX4G/cmp-card.png": {
+    "src": "/opt/UX4G/cmp-card.webp",
+    "light": false,
+    "w": 821,
+    "h": 252
+  },
+  "/projects/UX4G/cmp-date-picker.png": {
+    "src": "/opt/UX4G/cmp-date-picker.webp",
+    "light": false,
+    "w": 821,
+    "h": 216
+  },
+  "/projects/UX4G/cmp-file-upload.png": {
+    "src": "/opt/UX4G/cmp-file-upload.webp",
+    "light": false,
+    "w": 821,
+    "h": 298
+  },
+  "/projects/UX4G/cmp-journey-timeline.png": {
+    "src": "/opt/UX4G/cmp-journey-timeline.webp",
+    "light": false,
+    "w": 821,
+    "h": 573
+  },
+  "/projects/UX4G/cmp-otp-input.png": {
+    "src": "/opt/UX4G/cmp-otp-input.webp",
+    "light": false,
+    "w": 821,
+    "h": 153
+  },
+  "/projects/UX4G/cmp-progress-sla-indicator.png": {
+    "src": "/opt/UX4G/cmp-progress-sla-indicator.webp",
+    "light": false,
+    "w": 821,
+    "h": 313
+  },
+  "/projects/UX4G/cmp-status-banner.png": {
+    "src": "/opt/UX4G/cmp-status-banner.webp",
+    "light": false,
+    "w": 821,
+    "h": 218
+  },
+  "/projects/UX4G/cmp-status-pipeline.png": {
+    "src": "/opt/UX4G/cmp-status-pipeline.webp",
+    "light": false,
+    "w": 821,
+    "h": 188
+  },
+  "/projects/UX4G/cmp-stepper.png": {
+    "src": "/opt/UX4G/cmp-stepper.webp",
+    "light": false,
+    "w": 821,
+    "h": 214
+  },
+  "/projects/UX4G/flutter-home.png": {
+    "src": "/opt/UX4G/flutter-home.webp",
+    "light": false,
+    "w": 1440,
+    "h": 900
+  },
+  "/projects/UX4G/pat-aadhaar.png": {
+    "src": "/opt/UX4G/pat-aadhaar.webp",
+    "light": false,
+    "w": 380,
+    "h": 680
+  },
+  "/projects/UX4G/pat-app-status.png": {
+    "src": "/opt/UX4G/pat-app-status.webp",
+    "light": false,
+    "w": 360,
+    "h": 718
+  },
+  "/projects/UX4G/pat-declaration.png": {
+    "src": "/opt/UX4G/pat-declaration.webp",
+    "light": false,
+    "w": 360,
+    "h": 760
+  },
+  "/projects/UX4G/pat-otp.png": {
+    "src": "/opt/UX4G/pat-otp.webp",
+    "light": false,
+    "w": 380,
+    "h": 680
+  },
+  "/projects/UX4G/pat-payment-method.png": {
+    "src": "/opt/UX4G/pat-payment-method.webp",
+    "light": false,
+    "w": 360,
+    "h": 756
+  },
+  "/projects/UX4G/pat-payment-success.png": {
+    "src": "/opt/UX4G/pat-payment-success.webp",
+    "light": false,
+    "w": 360,
+    "h": 680
+  },
+  "/projects/UX4G/pat-signin.png": {
+    "src": "/opt/UX4G/pat-signin.webp",
+    "light": false,
+    "w": 380,
+    "h": 698
+  },
+  "/projects/UX4G/pat-success.png": {
+    "src": "/opt/UX4G/pat-success.webp",
+    "light": false,
+    "w": 380,
+    "h": 680
+  },
+  "/projects/UX4G/rn-home.png": {
+    "src": "/opt/UX4G/rn-home.webp",
+    "light": false,
+    "w": 1440,
+    "h": 900
+  },
+  "/projects/UX4G/ux4g logo.png": {
+    "src": "/opt/UX4G/ux4g logo.webp",
+    "light": false,
+    "w": 151,
+    "h": 54
+  },
+  "/projects/WLS_Retail/infiniti_splash.png": {
+    "src": "/opt/WLS_Retail/infiniti_splash.webp",
+    "light": false,
+    "w": 2160,
+    "h": 3840
+  },
+  "/projects/WLS_Retail/screen 1.png": {
+    "src": "/opt/WLS_Retail/screen 1.webp",
+    "light": false,
+    "w": 720,
+    "h": 1600
+  },
+  "/projects/WLS_Retail/screen 2.png": {
+    "src": "/opt/WLS_Retail/screen 2.webp",
+    "light": false,
+    "w": 720,
+    "h": 1600
+  },
+  "/projects/WLS_Retail/screen 3.png": {
+    "src": "/opt/WLS_Retail/screen 3.webp",
+    "light": false,
+    "w": 1526,
+    "h": 712
+  },
+  "/projects/WLS_Retail/screen.png": {
+    "src": "/opt/WLS_Retail/screen.webp",
+    "light": false,
+    "w": 290,
+    "h": 615
+  },
+  "/projects/WLS_Retail/Screenshot_20230712-145032.jpg": {
+    "src": "/opt/WLS_Retail/Screenshot_20230712-145032.webp",
+    "light": false,
+    "w": 1080,
+    "h": 2340
+  },
+  "/projects/WLS_Retail/splash_bg.png": {
+    "src": "/opt/WLS_Retail/splash_bg.webp",
+    "light": false,
+    "w": 1080,
+    "h": 1920
+  },
+  "/projects/WLS_Retail/splash_logo.png": {
+    "src": "/opt/WLS_Retail/splash_logo.webp",
+    "light": true,
+    "w": 183,
+    "h": 103
+  }
+}
